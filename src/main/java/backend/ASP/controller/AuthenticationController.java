@@ -35,7 +35,7 @@ public class AuthenticationController {
     @Autowired
     private PasswordEncoder passwordEncoder;
 
-    // Limite de tentativas de login que FALHAM, por nome de usuário (veja RateLimiter).
+    // Limite de tentativas de login que FALHAM, por nome de usuário .
     @Autowired
     private RateLimiter rateLimiter;
 
